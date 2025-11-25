@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77E152F6-49B4-4E04-9636-E5D331193DA0}|Task 5\\Task 5.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 5\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77E152F6-49B4-4E04-9636-E5D331193DA0}|Task 5\\Task 5.csproj|solutionrelative:task 5\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77E152F6-49B4-4E04-9636-E5D331193DA0}|Task 5\\Task 5.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77E152F6-49B4-4E04-9636-E5D331193DA0}|Task 5\\Task 5.csproj|solutionrelative:task 5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77E152F6-49B4-4E04-9636-E5D331193DA0}|Task 5\\Task 5.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 5\\smartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77E152F6-49B4-4E04-9636-E5D331193DA0}|Task 5\\Task 5.csproj|solutionrelative:task 5\\smartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77E152F6-49B4-4E04-9636-E5D331193DA0}|Task 5\\Task 5.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 5\\electronicstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77E152F6-49B4-4E04-9636-E5D331193DA0}|Task 5\\Task 5.csproj|solutionrelative:task 5\\electronicstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77E152F6-49B4-4E04-9636-E5D331193DA0}|Task 5\\Task 5.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 5\\electronicdevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77E152F6-49B4-4E04-9636-E5D331193DA0}|Task 5\\Task 5.csproj|solutionrelative:task 5\\electronicdevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2EEF0A7-21B9-4742-9A01-C0622EA4A0BC}|Task 4\\Task 4.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2EEF0A7-21B9-4742-9A01-C0622EA4A0BC}|Task 4\\Task 4.csproj|solutionrelative:task 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2EEF0A7-21B9-4742-9A01-C0622EA4A0BC}|Task 4\\Task 4.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 4\\bike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2EEF0A7-21B9-4742-9A01-C0622EA4A0BC}|Task 4\\Task 4.csproj|solutionrelative:task 4\\bike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2EEF0A7-21B9-4742-9A01-C0622EA4A0BC}|Task 4\\Task 4.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 4\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2EEF0A7-21B9-4742-9A01-C0622EA4A0BC}|Task 4\\Task 4.csproj|solutionrelative:task 4\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2EEF0A7-21B9-4742-9A01-C0622EA4A0BC}|Task 4\\Task 4.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 4\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2EEF0A7-21B9-4742-9A01-C0622EA4A0BC}|Task 4\\Task 4.csproj|solutionrelative:task 4\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F04724B-6D6B-4576-84DD-E2070CB27C84}|Task 3\\Task 3.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F04724B-6D6B-4576-84DD-E2070CB27C84}|Task 3\\Task 3.csproj|solutionrelative:task 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F04724B-6D6B-4576-84DD-E2070CB27C84}|Task 3\\Task 3.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 3\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F04724B-6D6B-4576-84DD-E2070CB27C84}|Task 3\\Task 3.csproj|solutionrelative:task 3\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F04724B-6D6B-4576-84DD-E2070CB27C84}|Task 3\\Task 3.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 3\\printer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F04724B-6D6B-4576-84DD-E2070CB27C84}|Task 3\\Task 3.csproj|solutionrelative:task 3\\printer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F04724B-6D6B-4576-84DD-E2070CB27C84}|Task 3\\Task 3.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 3\\nepaliteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F04724B-6D6B-4576-84DD-E2070CB27C84}|Task 3\\Task 3.csproj|solutionrelative:task 3\\nepaliteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F04724B-6D6B-4576-84DD-E2070CB27C84}|Task 3\\Task 3.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 3\\englishteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F04724B-6D6B-4576-84DD-E2070CB27C84}|Task 3\\Task 3.csproj|solutionrelative:task 3\\englishteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FEDE2FB-2BC3-4A8B-BD2F-5BDC108D7C64}|Task 2\\Task 2.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FEDE2FB-2BC3-4A8B-BD2F-5BDC108D7C64}|Task 2\\Task 2.csproj|solutionrelative:task 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FEDE2FB-2BC3-4A8B-BD2F-5BDC108D7C64}|Task 2\\Task 2.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 2\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FEDE2FB-2BC3-4A8B-BD2F-5BDC108D7C64}|Task 2\\Task 2.csproj|solutionrelative:task 2\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FEDE2FB-2BC3-4A8B-BD2F-5BDC108D7C64}|Task 2\\Task 2.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 2\\motorcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FEDE2FB-2BC3-4A8B-BD2F-5BDC108D7C64}|Task 2\\Task 2.csproj|solutionrelative:task 2\\motorcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FEDE2FB-2BC3-4A8B-BD2F-5BDC108D7C64}|Task 2\\Task 2.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 2\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FEDE2FB-2BC3-4A8B-BD2F-5BDC108D7C64}|Task 2\\Task 2.csproj|solutionrelative:task 2\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422D614B-5972-4522-92AC-97626CABE709}|Task 1\\Task 1.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422D614B-5972-4522-92AC-97626CABE709}|Task 1\\Task 1.csproj|solutionrelative:task 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422D614B-5972-4522-92AC-97626CABE709}|Task 1\\Task 1.csproj|d:\\grizz\\onedrive\\desktop\\workshop 5\\task 1\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422D614B-5972-4522-92AC-97626CABE709}|Task 1\\Task 1.csproj|solutionrelative:task 1\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ElectronicDevice.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 5\\ElectronicDevice.cs",
+              "RelativeDocumentMoniker": "Task 5\\ElectronicDevice.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 5\\ElectronicDevice.cs",
+              "RelativeToolTip": "Task 5\\ElectronicDevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:03:50.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Smartphone.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 5\\Smartphone.cs",
+              "RelativeDocumentMoniker": "Task 5\\Smartphone.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 5\\Smartphone.cs",
+              "RelativeToolTip": "Task 5\\Smartphone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:04:27.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 5\\Program.cs",
+              "RelativeDocumentMoniker": "Task 5\\Program.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 5\\Program.cs",
+              "RelativeToolTip": "Task 5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:51:04.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 5\\Laptop.cs",
+              "RelativeDocumentMoniker": "Task 5\\Laptop.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 5\\Laptop.cs",
+              "RelativeToolTip": "Task 5\\Laptop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:04:15.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ElectronicStore.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 5\\ElectronicStore.cs",
+              "RelativeDocumentMoniker": "Task 5\\ElectronicStore.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 5\\ElectronicStore.cs",
+              "RelativeToolTip": "Task 5\\ElectronicStore.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:04:01.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 4\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Task 4\\Vehicle.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 4\\Vehicle.cs",
+              "RelativeToolTip": "Task 4\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:02:30.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Car.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 4\\Car.cs",
+              "RelativeDocumentMoniker": "Task 4\\Car.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 4\\Car.cs",
+              "RelativeToolTip": "Task 4\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:02:22.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bike.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 4\\Bike.cs",
+              "RelativeDocumentMoniker": "Task 4\\Bike.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 4\\Bike.cs",
+              "RelativeToolTip": "Task 4\\Bike.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:02:16.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NepaliTeacher.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 3\\NepaliTeacher.cs",
+              "RelativeDocumentMoniker": "Task 3\\NepaliTeacher.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 3\\NepaliTeacher.cs",
+              "RelativeToolTip": "Task 3\\NepaliTeacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:59:06.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 4\\Program.cs",
+              "RelativeDocumentMoniker": "Task 4\\Program.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 4\\Program.cs",
+              "RelativeToolTip": "Task 4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:50:48.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Printer.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 3\\Printer.cs",
+              "RelativeDocumentMoniker": "Task 3\\Printer.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 3\\Printer.cs",
+              "RelativeToolTip": "Task 3\\Printer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:59:17.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 3\\Program.cs",
+              "RelativeDocumentMoniker": "Task 3\\Program.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 3\\Program.cs",
+              "RelativeToolTip": "Task 3\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwB8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:50:33.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 3\\Teacher.cs",
+              "RelativeDocumentMoniker": "Task 3\\Teacher.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 3\\Teacher.cs",
+              "RelativeToolTip": "Task 3\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:59:29.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EnglishTeacher.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 3\\EnglishTeacher.cs",
+              "RelativeDocumentMoniker": "Task 3\\EnglishTeacher.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 3\\EnglishTeacher.cs",
+              "RelativeToolTip": "Task 3\\EnglishTeacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:58:55.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Motorcycle.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 2\\Motorcycle.cs",
+              "RelativeDocumentMoniker": "Task 2\\Motorcycle.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 2\\Motorcycle.cs",
+              "RelativeToolTip": "Task 2\\Motorcycle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:57:12.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Car.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 2\\Car.cs",
+              "RelativeDocumentMoniker": "Task 2\\Car.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 2\\Car.cs",
+              "RelativeToolTip": "Task 2\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:57:01.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 2\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Task 2\\Vehicle.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 2\\Vehicle.cs",
+              "RelativeToolTip": "Task 2\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:56:11.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 1\\Program.cs",
+              "RelativeDocumentMoniker": "Task 1\\Program.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 1\\Program.cs",
+              "RelativeToolTip": "Task 1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:49:34.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 2\\Program.cs",
+              "RelativeDocumentMoniker": "Task 2\\Program.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 2\\Program.cs",
+              "RelativeToolTip": "Task 2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:50:18.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 1\\BankAccount.cs",
+              "RelativeDocumentMoniker": "Task 1\\BankAccount.cs",
+              "ToolTip": "D:\\grizz\\OneDrive\\Desktop\\Workshop 5\\Task 1\\BankAccount.cs",
+              "RelativeToolTip": "Task 1\\BankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:54:24.51Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
